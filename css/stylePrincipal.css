@@ -1,0 +1,427 @@
+.cab {
+    background-color: #E6E6E6;
+}
+
+/*icone LOGO*/
+.LOGOimg {
+    width: 60%;
+    float: right;
+}
+
+/*icone WTZ*/
+.WTZ {
+    background-color: #ECE2D0;
+}
+
+.WTZimg {
+    width: 10%;
+    padding-top: 2%;
+}
+
+.WTZtel {
+    font-family: Gantari, Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    /*espessura da linha*/
+    padding-top: 3%;
+}
+
+.WTZatendimento {
+    color: dimgray;
+    font-family: Georgia;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+
+/*icone RELOGIO*/
+.RELOG {
+    background-color: #FC89F7;
+}
+
+.RELOGimg {
+    width: 12%;
+}
+
+.RELOGatendimento {
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.RELOGsemana {
+    color: black;
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+/*icone CALENDARIO*/
+.CALEN {
+    background-color: #FF4F42;
+}
+
+.CALENimg {
+    width: 10%;
+    padding-top: 3%;
+    padding-bottom: 10%;
+}
+
+.CALENagendamento {
+    font-family: Gantari, Sans-serif;
+    /*font-weight: bold;*/
+    width: 60%;
+    border: none;
+    border-radius: 8%;
+    font-size: 18px;
+}
+
+/*INSTAGRAN E FACE INSFACE*/
+.INSFACEimg1 {
+    width: 10%;
+    padding-top: 1%;
+    margin-right: 500%;
+}
+
+
+
+/*barra de navegacao*/
+.navHeader {
+    background-color: #D8076B;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-top: 4px solid black;
+
+}
+
+li {
+    display: inline-block;
+    color: white;
+    font-size: px;
+    margin-right: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/*-------------------FINAL HEADER ------------------*/
+/*MENU*/
+.menu{
+    background-color: #E6E6E6;
+    height: 430%;
+}
+
+.imgprin{
+    height: 800px;
+    
+}
+.ACardioclinica h1{
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #AF976D;
+    padding-top: 35px;
+    padding-bottom: 15px;
+}
+.ACardioclinica{
+    background: #D9C5A3 ;
+    background: linear-gradient(#d99ab8,#D8076B);
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.ACardioclinica h2{
+    font-size: 32px;
+    font-family: "Gantari", Sans-serif;
+    color: white;
+}
+
+.ACardioclinica p{
+    font-size: 16px;
+    font-family: "Gantari", Sans-serif;
+    color: white;
+}
+
+.ACardioclinica img{
+    border-radius: 110px 30px 110px 20px;
+}
+
+.ACardioclinica div{
+    padding-right: 65px;
+    line-height: 1.5;
+    
+}
+
+.ACardioclinica button{
+    color: white;
+    font-weight: 500;
+    padding-top: 10px;
+    padding-left: 22px;
+    padding-right: 22px;
+    padding-bottom: 10px;
+    margin-top: 20px;
+    background-color: #61CE7000;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-radius: 5px 5px 5px 5px;
+    border: solid 2px white;
+    font-size: 15px;
+    font-family: "Gantari", Sans-serif;
+    color: white;
+    font-weight: 500;
+    padding-top: 10px;
+    padding-left: 22px;
+    padding-right: 22px;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+/*ESPECIALIDADES*/
+
+.Especialidade .EspecialidadesDivImg01{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/01.png);}
+.Especialidade .EspecialidadesDivImg02{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/02.png);}
+.Especialidade .EspecialidadesDivImg03{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/03.png);}
+.Especialidade .EspecialidadesDivImg04{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/04.png);}
+.Especialidade .EspecialidadesDivImg05{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/05.png);}
+.Especialidade .EspecialidadesDivImg06{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/06.png);}
+.Especialidade .EspecialidadesDivImg07{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/07.png);}
+.Especialidade .EspecialidadesDivImg08{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/08.png);}
+.Especialidade .EspecialidadesDivImg09{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/09.png);}
+.Especialidade .EspecialidadesDivImg10{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/10.png);}
+.Especialidade .EspecialidadesDivImg11{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/11.png);}
+.Especialidade .EspecialidadesDivImg12{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/12.png);}
+.Especialidade .EspecialidadesDivImg13{background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../imgPrincipal/13.png);}
+
+.Especialidade div{
+    height: 550px;
+    margin-bottom: 25px;
+    border: 25px solid #E6E6E6 ; 
+    border-radius: 35px;
+    padding-top: 130px;
+    height: 440px;
+    margin-bottom: 25px;
+    background-size: cover;
+   /* linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));*/
+}
+
+.Especialidade button{
+    background-color: #AF976D;
+    border-style: none;
+    border-radius: 21px 21px 21px 21px;
+    padding: 14px 22px 14px 22px;
+    color: white;
+    font-weight: bold;
+    margin-top: 100px;
+}
+
+
+.Especialidade p{
+    font-size: 15px;
+    background-color: rgba(0, 0, 0, 0.23);
+    font-family: "Gantari", Sans-serif;
+    color: white;
+    padding-left: 6px;
+    padding-right: 6px;
+   
+}
+.Especialidade h3{
+    font-family: "Gantari", Sans-serif;
+    font-weight: 600;
+    color: #FFFFFF;
+    font-size: 28px;
+    margin-bottom: 25px;
+   
+}
+
+.TituloEspecialidades{
+   font-family: "Gantari", Sans-serif;
+   color: #AF976D;
+    font-size: 1.5rem;
+    font-weight: 550;    
+    padding-top: 32px;
+    padding-bottom: 14px;
+   
+}
+/*NOSSA ATUACAO*/
+
+.NossaAtuacao h2{
+    font-family: "Gantari", Sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #AF976D;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.NossaAtuacao p{
+    font-family: "Gantari", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #8D8D8D;
+    line-height: 1.2;
+    margin-right: 37px;
+}
+.NossaAtuacao h3{
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #222222;
+    padding-bottom: 25px;
+}
+
+.NossaAtuacao h2{
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #AF976D;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.NossaAtuacao .h2expertise{
+    font-family: "Gantari", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #8D8D8D;
+    padding-bottom: 10px;
+    margin-top: 35px;
+}
+
+.NossaAtuacao{
+    padding-bottom: 65px;
+}
+.NossaAtuacao .principal{
+    border-radius: 27px;
+}
+
+.NossaAtuacao .principal{
+    border-radius: 18px;
+    margin-left: 55px;
+}
+
+/*CONVENIOS*/
+
+.NossaAtuacaoLinha{
+    height: 3px;
+    width: 14%;
+    background-color: black;
+    border: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.Convenios{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(..//imgServExames/medicos.jpg);
+    background-size: 100%;
+    height: 350px;
+}
+
+
+.Convenios h2{
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #FFFFFF;
+    padding-top: 65px;
+}
+/*sessao 6*/
+.FiqueSabendo h2{
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #AF976D;
+    margin-top: 35px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.FiqueSabendo h3{
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #CACACA;
+    padding-left: 12px;
+}
+
+.FiqueSabendo .div1{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(..//imgServExames/roda01.jpg);background-size: cover;border-radius: 22px;}
+.FiqueSabendo .div2{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(..//imgServExames/roda02.png);background-size: cover;border-radius: 22px;}
+.FiqueSabendo .div3{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(..//imgServExames/roda03.png);background-size: cover;border-radius: 22px;}
+
+.FiqueSabendo div{
+    border: 10px solid rgb(238, 238, 238);
+    height: 280px;
+    padding-top: 15px;
+}
+
+.FiqueSabendo p{
+    font-family: "Gantari", Sans-serif;
+    color: white;
+    font-size: 22px;
+    padding-left: 12px;
+    padding-top: 150px;
+    line-height: 1;
+}
+
+.FiqueSabendo .acima{
+    padding-top: 127px;
+}
+
+.lineindex6{
+ background-color: white;
+    height: 2px;
+    width: 15%;
+    border: none;
+    margin-left: 12px;
+    padding-left: 0;
+}
+
+.FiqueSabendo button{
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    margin-top: 34px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #AF976D;
+    font-family: "Gantari", Sans-serif;
+    font-weight: 700;
+    color: white;
+    border: none;
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    margin-top: 34px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+/*-------------------Final Sesion 1 ------------------*/
+.Rodape{height: 40%;}
+.RodapeLogo{padding-top: 5%;}
+
+.RodapeH1{
+    color:#B8783F ;
+    text-align: center;
+}
+.RodapeAtendimento{
+    padding-top: 5%;
+    font-family: Gantari, Sans-serif;       
+    font-size: 18px;
+    font-weight: 550;
+    text-align: left;
+    color: dimgray;
+    line-height: 1.6;
+}
+.RodapeEndereco{padding-top: 1%;}
+

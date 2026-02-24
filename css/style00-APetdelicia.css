@@ -1,0 +1,323 @@
+.cab {
+    background-color: #E6E6E6;
+}
+
+/*icone LOGO*/
+.LOGOimg {
+    width: 60%;
+    float: right;
+}
+
+/*icone WTZ*/
+.WTZ {
+    background-color: #ECE2D0;
+}
+
+.WTZimg {
+    width: 10%;
+    padding-top: 2%;
+}
+
+.WTZtel {
+    font-family: Gantari, Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    /*espessura da linha*/
+    padding-top: 3%;
+}
+
+.WTZatendimento {
+    color: dimgray;
+    font-family: Georgia;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+
+/*icone RELOGIO*/
+.RELOG {
+    background-color: #FC89F7;
+}
+
+.RELOGimg {
+    width: 12%;
+}
+
+.RELOGatendimento {
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.RELOGsemana {
+    color: black;
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+/*icone CALENDARIO*/
+.CALEN {
+    background-color: #FF4F42;
+}
+
+.CALENimg {
+    width: 10%;
+    padding-top: 3%;
+    padding-bottom: 10%;
+}
+
+.CALENagendamento {
+    font-family: Gantari, Sans-serif;
+    /*font-weight: bold;*/
+    width: 60%;
+    border: none;
+    border-radius: 8%;
+    font-size: 18px;
+}
+
+/*INSTAGRAN E FACE INSFACE*/
+.INSFACEimg1 {
+    width: 10%;
+    padding-top: 1%;
+    margin-right: 500%;
+}
+
+
+
+/*barra de navegacao*/
+.navHeader {
+    background-color: #D8076B;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-top: 4px solid black;
+
+}
+
+li {
+    display: inline-block;
+    color: white;
+    font-size: px;
+    margin-right: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+/*-------------------FINAL HEADER ------------------*/
+.menu {
+    background-color: #E6E6E6;
+    height: 260%;
+}
+
+.TituloPrincipal {
+    color: #7F35FC;
+    font-family: Gantari, Sans-serif;
+    font-size: 32px;
+    padding-top: 2%;
+    font-weight: 600;
+    padding-bottom: 7%;
+
+
+}
+
+.TituloSegundo {
+    color: #7F35FC;
+    font-family: Gantari, Sans-serif;
+    font-size: 32px;
+    padding-top: 2%;
+    font-weight: 600;
+    text-align: left;
+    padding-bottom: 4%;
+}
+
+.QuemSomosTexto {
+    text-align: left;
+    font-family: "Gantari", Sans-serif;
+    font-weight: 400;
+    color: #7a7a7a;
+
+}
+
+.s1QuemSomos img {
+    border-radius: 20px;
+    float: left;
+    width: 100%;
+}
+
+/**/
+/**/
+.PropH1 {
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #7F35FC;
+    padding-top: 65px;
+    padding-bottom: 10px;
+
+}
+
+.InpH2 {
+    font-family: "Gantari", Sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #464646;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+
+.s2Proposito div {
+    background-color: #ECECEC;
+    border-radius: 24px;
+    height: 400px;
+    border: 15px solid #E6E6E6;
+    width: 400px;
+}
+
+.s2Proposito h1 {
+    font-family: "Gantari", Sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #191919;
+}
+
+.s2Proposito h2 {
+    text-align: center;
+    font-family: "Gantari", Sans-serif;
+    font-weight: 400;
+    color: #7a7a7a;
+    margin-top: 15%;
+}
+
+.s2Proposito hr {
+    height: 3px;
+    width: 20%;
+    background-color: #D8076B;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    border: none;
+}
+
+/*NOSSA HISTORIA*/
+
+.NossaHistoria h2 {
+    font-family: "Gantari", Sans-serif;
+    font-weight: 500;
+    padding-bottom: 13px;
+    font-size: 16px;
+    color: #464646;
+}
+
+.NossaHistoria hr {
+    height: 3px;
+    width: 8%;
+    background-color: #D8076B;
+    margin-left: 0px;
+    border: none;
+}
+
+.NossaHistoria h1 {
+    color: #7F35FC;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    font-family: "Gantari", Sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #7F35FC;
+    padding-top: 20px;
+    padding-bottom: 15px;
+
+}
+.NossaHistoria p {
+    font-family: "Gantari", Sans-serif;
+    color: #7A7A7A;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-block-end: .8rem;
+}
+/*LINHA DO TEMPO*/
+
+.LinhaDoTempo h2{
+    font-family: "Gantari", Sans-serif;
+    color: #464646;
+    font-size: 21px;
+    font-weight: 600;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.LinhaDoTempo hr {
+    height: 3px;
+    width: 20%;
+    background-color: #D8076B;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    border: none;
+    text-align: left;
+}
+
+.LinhaDoTempo{
+    padding-top: 55px;
+}
+
+.LinhaDoTempo div{
+    background-color: #ECECEC;
+    padding-right: 24px;
+    padding-bottom: 24px;
+    padding-left: 24px;
+    
+}
+.LinhaDoTempo p{
+    font-family: "Gantari", Sans-serif;
+    color: #7A7A7A;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-block-end: .8rem;
+}
+
+.Fotos img{
+    width: 400px;
+    height: 260px;
+}
+
+
+/*-------------------Final Sesion 1 ------------------*/
+/*-------------------- Inicio Rodape -----------------*/
+
+.Rodape {
+    height: 40%;
+}
+
+.RodapeLogo {
+    padding-top: 5%;
+}
+
+.RodapeH1 {
+    color: #D8076B;
+    text-align: center;
+}
+
+.RodapeAtendimento {
+    padding-top: 5%;
+    font-family: Gantari, Sans-serif;
+    font-size: 18px;
+    font-weight: 550;
+    text-align: left;
+    color: dimgray;
+    line-height: 1.6;
+}
+
+.RodapeEndereco {
+    padding-top: 1%;
+}
+
+.RodapeLogoimg{
+width: 300px;
+height: 150px;
+
+}

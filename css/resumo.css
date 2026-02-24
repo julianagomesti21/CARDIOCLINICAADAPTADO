@@ -1,0 +1,45 @@
+.t1{
+    /*texto*/
+color: purple;
+background-color: aqua;
+font-size: 40px;
+font-weight: 900; /*espessura negrito*/
+font-family: 'Courier New', Courier, monospace; 
+text-align: center;
+line-height: 30px;   /*aumenta espaçamento /  tamanho da linha */
+text-align: center;  /*centraliza*/
+text-align: left;    /* alinha a esquerda*/
+text-align: right;   /* alinha a direita*/
+text-align: justify; /*distribui o texto uniforme na tela*/
+
+
+padding-top: 50px;   /* afasta o elemento em cima (dentro)             */
+padding-botton:50px; /* afasta o elemento em baixo (dentro)            */
+padding-left:50px;   /* afasta o elemento na esquerda (dentro)         */
+padding-right:50px;  /* afasta o elemento na direita (dentro)          */
+padding:50px;        /* afasta os elementos em todos os lados (dentro) */
+
+/* comentario aqui */
+flex-wrap: wrap; /* permite todo elemento flex para que ele quebre a linha apos atingir o limite do componente */
+background:linear; /*gradient; -> combinação de cores (cssgradient)*/
+background-imagem:url(../imagem/nomeDaImagem.jpg); /*imagem de fundo*/
+background-repeat:no-repeat; /*para não repetir o background*/
+background-size:cover;/* -> estica a imagem até o fim da tela*/
+
+
+    /*div*/
+display: flex;
+display: block; /*transforma inline-lvl em box-lvl*/
+
+margin-right: 35%;
+margin-left: 35%;
+margin-top:20px;
+margin-bottom: 20px;
+
+border: none;
+border: 2px solid rgb(0, 0, 0); /*espessura*/
+
+width: 100px;
+height: 30px;
+
+}

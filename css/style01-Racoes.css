@@ -1,0 +1,406 @@
+.cab {
+    background-color: #E6E6E6;
+}
+
+/*icone LOGO*/
+.LOGOimg {
+    width: 60%;
+    float: right;
+}
+
+/*icone WTZ*/
+.WTZ {
+    background-color: #ECE2D0;
+}
+
+.WTZimg {
+    width: 10%;
+    padding-top: 2%;
+}
+
+.WTZtel {
+    font-family: Gantari, Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    /*espessura da linha*/
+    padding-top: 3%;
+}
+
+.WTZatendimento {
+    color: dimgray;
+    font-family: Georgia;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+
+/*icone RELOGIO*/
+.RELOG {
+    background-color: #FC89F7;
+}
+
+.RELOGimg {
+    width: 12%;
+}
+
+.RELOGatendimento {
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.RELOGsemana {
+    color: black;
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+/*icone CALENDARIO*/
+.CALEN {
+    background-color: #FF4F42;
+}
+
+.CALENimg {
+    width: 10%;
+    padding-top: 3%;
+    padding-bottom: 10%;
+}
+
+.CALENagendamento {
+    font-family: Gantari, Sans-serif;
+    /*font-weight: bold;*/
+    width: 60%;
+    border: none;
+    border-radius: 8%;
+    font-size: 18px;
+}
+
+/*INSTAGRAN E FACE INSFACE*/
+.INSFACEimg1 {
+    width: 10%;
+    padding-top: 1%;
+    margin-right: 500%;
+}
+
+
+
+/*barra de navegacao*/
+.navHeader {
+    background-color: #D8076B;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-top: 4px solid black;
+
+}
+
+li {
+    display: inline-block;
+    color: white;
+    font-size: px;
+    margin-right: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/*-------------------FINAL HEADER ------------------*/
+/*-------------------EXPANDIR RAÇÃO ------------------*/
+.botaoLerMais {
+    font-size: 15px;
+    background-color: #D8076B;
+    color: white;
+    padding: 12px 95px;
+    border: 2px solid white;
+    border-radius: 15px;
+    height: 45px;
+    margin-top: 10px;
+
+}
+
+.BotaoFechar {
+    padding: 10px 10px;
+    margin-top: 15px;
+    margin-left: 28px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.879);
+    border-radius: 10px;
+}
+
+.racaoH1 {
+    font-size: 20px;
+    color: #0083AE;
+    margin-top: 30px;
+}
+
+.racaoH2 {
+    font-size: 18px;
+    color: #7F35FC;
+    margin-top: 30px;
+    font-weight: 50;
+}
+
+.racao img {
+    width: 200px;
+    height: 225px;
+    border-radius: 10px;
+    margin-left: 28px;
+    margin-top: 20px;
+    z-index: 3;
+}
+
+.racao {
+    display: none;
+    z-index: 2;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.692);
+    top: 0;
+}
+
+.R1 {
+    background-color: white;
+    width: 650px;
+    height: 300px;
+    margin-top: 300px;
+    margin-left: 35%;
+    border-radius: 10px;
+}
+
+#Racao1:target {
+    display: block;
+}
+
+#Racao2:target {
+    display: block;
+}
+
+#Racao3:target {
+    display: block;
+}
+
+#Racao4:target {
+    display: block;
+}
+
+#Racao5:target {
+    display: block;
+}
+
+#Racao6:target {
+    display: block;
+}
+
+#Racao2:target {
+    display: block;
+}
+
+#Racao7:target {
+    display: block;
+}
+
+#Racao8:target {
+    display: block;
+}
+
+#Racao9:target {
+    display: block;
+}
+
+#Racao10:target {
+    display: block;
+}
+
+#Racao11:target {
+    display: block;
+}
+
+#Racao12:target {
+    display: block;
+}
+
+#Racao13:target {
+    display: block;
+}
+
+#Racao14:target {
+    display: block;
+}
+
+#Racao15:target {
+    display: block;
+}
+
+#Racao16:target {
+    display: block;
+}
+
+#Racao17:target {
+    display: block;
+}
+
+#Racao18:target {
+    display: block;
+}
+
+#Racao19:target {
+    display: block;
+}
+
+#Racao20:target {
+    display: block;
+}
+
+#Racao21:target {
+    display: block;
+}
+
+#Racao22:target {
+    display: block;
+}
+
+#Racao23:target {
+    display: block;
+}
+
+/*-------------------FINAL EXPANDIR RAÇÃO ------------------*/
+
+
+
+
+
+
+
+
+
+
+.menu {
+    background-color: #E6E6E6;
+    height: 490%;
+}
+
+.TituloPrincipal {
+    color: #7F35FC;
+    font-family: Gantari, Sans-serif;
+    font-size: 32px;
+    padding-top: 2%;
+    font-weight: 600;
+}
+
+.liMenu {
+    display: inline-block;
+    font-family: Gantari, Sans-serif;
+    color: #7F35FC;
+    font-size: 35 px;
+    margin-right: 20px;
+    /*text-transform: uppercase;*/
+    font-weight: bold;
+    padding-top: 1%;
+}
+
+.paip {
+    color: black;
+}
+
+.s1Medicos {
+    padding-top: 3%;
+    text-align: center;
+}
+
+.s1Medicos div {
+    background-color: white;
+    border-radius: 24px;
+    border: 15px solid #E6E6E6;
+    height: 680px;
+}
+
+.s1Medicos h1 {
+    font-family: Gantari, Sans-serif;
+    color: #7F35FC;
+    font-size: 18px;
+    font-weight: 700;
+    height: 70px;
+    padding-top: 20%;
+    padding-bottom: 20%;
+}
+
+.s1Medicos img {
+    width: 220px;
+    height: 380px;
+    border-radius: 14px;
+}
+
+.s1Medicos h2 {
+    color: black;
+    height: 50px;
+    font-weight: 700;
+
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+
+}
+
+.s1Medicos h3 {
+    color: #6b7280;
+    font-weight: 600;
+
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.s1Medicos button {
+    margin-top: auto;
+    width: 90%;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #D8076B;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/*-------------------- Inicio Rodape -----------------*/
+
+.Rodape {
+    height: 40%;
+}
+
+.RodapeLogo {
+    padding-top: 5%;
+}
+
+.RodapeH1 {
+    color: #D8076B;
+    text-align: center;
+}
+
+.RodapeAtendimento {
+    padding-top: 5%;
+    font-family: Gantari, Sans-serif;
+    font-size: 18px;
+    font-weight: 550;
+    text-align: left;
+    color: dimgray;
+    line-height: 1.6;
+}
+
+.RodapeEndereco {
+    padding-top: 1%;
+}
+
+.RodapeLogoimg {
+    width: 300px;
+    height: 150px;
+
+}

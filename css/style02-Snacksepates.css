@@ -1,0 +1,197 @@
+.cab {
+    background-color: #E6E6E6;
+}
+
+/*icone LOGO*/
+.LOGOimg {
+    width: 60%;
+    float: right;
+}
+
+/*icone WTZ*/
+.WTZ {
+    background-color: #ECE2D0;
+}
+
+.WTZimg {
+    width: 10%;
+    padding-top: 2%;
+}
+
+.WTZtel {
+    font-family: Gantari, Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    /*espessura da linha*/
+    padding-top: 3%;
+}
+
+.WTZatendimento {
+    color: dimgray;
+    font-family: Georgia;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+
+/*icone RELOGIO*/
+.RELOG {
+    background-color: #FC89F7;
+}
+
+.RELOGimg {
+    width: 12%;
+}
+
+.RELOGatendimento {
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.RELOGsemana {
+    color: black;
+    font-family: Gantari, Sans-serif;
+    padding-top: 3%;
+    font-size: 16px;
+}
+
+/*icone CALENDARIO*/
+.CALEN {
+    background-color: #FF4F42;
+}
+
+.CALENimg {
+    width: 10%;
+    padding-top: 3%;
+    padding-bottom: 10%;
+}
+
+.CALENagendamento {
+    font-family: Gantari, Sans-serif;
+    /*font-weight: bold;*/
+    width: 60%;
+    border: none;
+    border-radius: 8%;
+    font-size: 18px;
+}
+
+/*INSTAGRAN E FACE INSFACE*/
+.INSFACEimg1 {
+    width: 10%;
+    padding-top: 1%;
+    margin-right: 500%;
+}
+
+
+
+/*barra de navegacao*/
+.navHeader {
+    background-color: #D8076B;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-top: 4px solid black;
+
+}
+
+li {
+    display: inline-block;
+    color: white;
+    font-size: px;
+    margin-right: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+/*-------------------FINAL HEADER ------------------*/
+.menu{
+    background-color: #E6E6E6;
+    height: 530%;
+}
+
+.TituloPrincipal{
+    color: #7F35FC;
+    font-family: Gantari, Sans-serif;
+    font-size: 32px;
+    padding-top: 2%;
+    font-weight: 600;
+    padding-bottom: 2%;
+}
+
+.menu h2{
+  font-family: "Gantari", Sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #2E2E2E;
+}
+.menu h4{
+    font-family: "Gantari", Sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #7F35FC;
+    margin-top: 2%;
+}
+
+.menu img{
+    width: 150px;
+    padding-top: 2px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+}
+
+.ultra div{
+    background-color: white;
+    border: 10px solid  #E6E6E6;
+    border-radius: 20px;
+    height: 50%;
+}
+
+.menu h3{
+    font-family: "Roboto", Sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #7a7a7a;
+    line-height: 1.5;
+    margin-left: 15%;
+}
+
+.DivAleatorias{
+    background-color: white;
+    border: 10px solid  #E6E6E6;
+    border-radius: 20px;
+    height: 50%;
+
+}
+.DivCentral{
+    background-color: white;
+    border: 10px solid  #E6E6E6;
+    border-radius: 20px;   
+
+}
+
+
+/*-------------------Final Sesion 1 ------------------*/
+.Rodape{height: 40%;}
+.RodapeLogo{padding-top: 5%;}
+
+.RodapeH1{
+    color:#B8783F ;
+    text-align: center;
+}
+.RodapeAtendimento{
+    padding-top: 5%;
+    font-family: Gantari, Sans-serif;       
+    font-size: 18px;
+    font-weight: 550;
+    text-align: left;
+    color: dimgray;
+    line-height: 1.6;
+}
+.RodapeEndereco{padding-top: 1%;}
+
